@@ -1,0 +1,54 @@
+{
+    "name": "12-my-calculator",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "12-my-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "rizwan"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "12-my-calculator@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-VuzREyNgJ6m3JFVxqhXRimr/S2cMNEBomDXjeXqcR6SKAPEI6HdViU26mo8eY0u/kWy5XimHLjlliqOnCjQ27w==",
+        "shasum": "b0dd24b13877420edba4721fda852f7eee068875",
+        "tarball": "https://registry.npmjs.org/12-my-calculator/-/12-my-calculator-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14716,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDonrJvsZH9kcZSPP3EsAWQ6NoH/DmbaIYpU3Got9yajAiBoCh+ARN6MyXdRj92/80YQVAljV/XH/OkBf0sbf622ng=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "rizwan-ali",
+        "email": "rizwanbaloch0099@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "rizwan-ali",
+            "email": "rizwanbaloch0099@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12-my-calculator_1.0.0_1711311294690_0.40986169699276176"
+    },
+    "_hasShrinkwrap": false
+}

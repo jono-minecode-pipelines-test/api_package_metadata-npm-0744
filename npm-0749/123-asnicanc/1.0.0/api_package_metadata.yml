@@ -1,0 +1,50 @@
+{
+    "name": "123-asnicanc",
+    "version": "1.0.0",
+    "description": "nodejs\u5de5\u5177\u5305",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "typings": "index.d.ts",
+    "keywords": [
+        "download",
+        "mongodb"
+    ],
+    "author": {
+        "name": "zhangfengyuan"
+    },
+    "license": "ISC",
+    "_id": "123-asnicanc@1.0.0",
+    "_nodeVersion": "14.18.1",
+    "_npmVersion": "6.14.15",
+    "dist": {
+        "integrity": "sha512-FYMHNp7BX6zUoLahFCCWieBgqzZvgMwySDUdXDkBVDnmmrG2P+IdFWI29Lc8NHlVbGdIBCDzN1ld46LTHyRGnA==",
+        "shasum": "de2253da431edf7f90f2b2a87ad1ccf8a69c0af6",
+        "tarball": "https://registry.npmjs.org/123-asnicanc/-/123-asnicanc-1.0.0.tgz",
+        "fileCount": 8,
+        "unpackedSize": 10607,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIByaZ8C7d3VDSIixDRE9XiFq13Nof8MoKpdfGXKvRmQSAiB1EIv2BfIMPkPSlI7W+v6jADHXYaPuU0vH7TlEBkQkOw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "zhangfengyuan",
+        "email": "845156450@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zhangfengyuan",
+            "email": "845156450@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/123-asnicanc_1.0.0_1697694216700_0.4935385581324352"
+    },
+    "_hasShrinkwrap": false
+}

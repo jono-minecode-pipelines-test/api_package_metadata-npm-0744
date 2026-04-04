@@ -1,0 +1,54 @@
+{
+    "name": "14atm-machine-03",
+    "version": "2.0.1",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "14atm-machine-03": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@faker-js/faker": "^8.4.1",
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "14atm-machine-03@2.0.1",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-FOxoaOC4b3B6hj3I84xjeHYuKfgbydh88oEBDT7kHdfIp8DVShcmbq7ZGl62UOZP7FrwfhAaV278UjjHKe9nLQ==",
+        "shasum": "1202d3c6d99278687f309daaaba26166843778cf",
+        "tarball": "https://registry.npmjs.org/14atm-machine-03/-/14atm-machine-03-2.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15752,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDxkNspE0oBqvkRaROn5vKxG9mlMKMyNzlD+KwbJYpGNAiAqmGopj06TQhjYLV24amOAHPaaL1E94vJz5MtftrGctw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "sabahat03",
+        "email": "sabahatsabahat1999@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sabahat03",
+            "email": "sabahatsabahat1999@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/14atm-machine-03_2.0.1_1712096022048_0.33781105350403307"
+    },
+    "_hasShrinkwrap": false
+}

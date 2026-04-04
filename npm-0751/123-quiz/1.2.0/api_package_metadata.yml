@@ -1,0 +1,55 @@
+{
+    "name": "123-quiz",
+    "version": "1.2.0",
+    "description": "\"# Quiz-node.js\"",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "123-quiz": "quiz.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.23"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "123-quiz@1.2.0",
+    "gitHead": "a7455fc19853d17626e5d4a52e3c4e1854201f5e",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-bcf+Pjc+OrgZax2nl+ZVL6uqfqaZmEzd+mfORuV9fEs1AeaSEBeYaRWJkrOMKJx7ZCokRFkxmpMQQ19dnobedw==",
+        "shasum": "792865e87875b775f496bc3a7cb3ae6e889b3513",
+        "tarball": "https://registry.npmjs.org/123-quiz/-/123-quiz-1.2.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 23387,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICSBZNH3pNhKjDwstZhjmozPPNPCynKbyWjd6mOeG/wYAiEAoBhlExPTTZk1+aoustYmJsNlDAViDqap5mq8YT2qSUA="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "sidra123",
+        "email": "smartgirlbarbie28@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sidra123",
+            "email": "smartgirlbarbie28@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/123-quiz_1.2.0_1720476289757_0.03128833593450708"
+    },
+    "_hasShrinkwrap": false
+}
