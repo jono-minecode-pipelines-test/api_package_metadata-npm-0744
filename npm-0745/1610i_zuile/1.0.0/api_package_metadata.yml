@@ -1,0 +1,44 @@
+{
+    "name": "1610i_zuile",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+        "express": "^4.15.3"
+    },
+    "_id": "1610i_zuile@1.0.0",
+    "_shasum": "823b44e51cbd0b6d9994096f4c10e41b50e0be88",
+    "_from": ".",
+    "_npmVersion": "3.8.9",
+    "_nodeVersion": "6.2.0",
+    "_npmUser": {
+        "name": "zuilezuile",
+        "email": "923130364@qq.com"
+    },
+    "dist": {
+        "shasum": "823b44e51cbd0b6d9994096f4c10e41b50e0be88",
+        "tarball": "https://registry.npmjs.org/1610i_zuile/-/1610i_zuile-1.0.0.tgz",
+        "integrity": "sha512-9BnZ9zi0o7AxOBszMrzcMW0MfRGZo2BdUuxz7t/3iFKTpXQF5A60WNI42LjHep2V7qerLxon8vZKx28al/CEMw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDgQVRPe4NAT6QQGNtuj1lJkXakNNY5eEGhvnqCgaeTWAiAZYtzGghDWMI6Vrwhd571gsmJMqFA9HWjYF1IEEgAQVw=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "zuilezuile",
+            "email": "923130364@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1610i_zuile-1.0.0.tgz_1497344968625_0.7614436498843133"
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "name": "1508-cli",
+    "version": "1.0.0",
+    "description": "1508 CLI for Angular boilerplate",
+    "main": "index.js",
+    "bin": {
+        "1508": "./bin/cli.js"
+    },
+    "author": {
+        "name": "Sune Radich Vestergaard | 1508"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "colors": "^1.1.2",
+        "commander": "^2.11.0",
+        "custom-template-generator": "^0.1.1",
+        "prompt": "^1.0.0"
+    },
+    "gitHead": "a6362c953ef39ea7625932f420c56e211ffa4453",
+    "_id": "1508-cli@1.0.0",
+    "_npmVersion": "5.3.0",
+    "_nodeVersion": "6.11.2",
+    "_npmUser": {
+        "name": "suneradich",
+        "email": "srv@1508.dk"
+    },
+    "dist": {
+        "integrity": "sha512-F3cV5HdC3GVx40v0GklwnXd/icD6pcrcju89gF9UMivcepH7Fw/U0rXTLAJVKps/4PIVpn2J+OoeF78CaTBpgw==",
+        "shasum": "30b793d42f41f3f188df8a4471541dedf326e7ef",
+        "tarball": "https://registry.npmjs.org/1508-cli/-/1508-cli-1.0.0.tgz",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGYO3A+va/qSgbIWP0xsyZpRof8HXQzIoq7CubghYIChAiEA0FNY8fkyC/45kMg2whqrDrO5lvg/Uc2tFZxZZkdYfQ0="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "suneradich",
+            "email": "srv@1508.dk"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1508-cli-1.0.0.tgz_1502783426069_0.11628884263336658"
+    }
+}

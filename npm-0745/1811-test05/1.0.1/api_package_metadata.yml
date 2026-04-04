@@ -1,0 +1,45 @@
+{
+    "name": "1811-test05",
+    "version": "1.0.1",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1811-test05@1.0.1",
+    "_nodeVersion": "14.15.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-Xv6U98t4TZJAxCSAfn+bwEO4vVIsfU14xw37/KLmTgkUT1ipKKIx9c3au3BYIE9Q9O+Hx0PewJvwnL+k+BRLbQ==",
+        "shasum": "c0158930ae849a4c673682215a855fa13bdcb8fe",
+        "tarball": "https://registry.npmjs.org/1811-test05/-/1811-test05-1.0.1.tgz",
+        "fileCount": 3,
+        "unpackedSize": 808,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgozQVCRA9TVsSAnZWagAA7TkP/2BHzFifkzhvxZ5oDrmT\nmLuzv2sgDI4UE0KJ1rxMsj3WLqDrYVs0OhIZo2c2HGODL4AjN7pAOp4mI9Y4\npp3T1wJ+cKqwKMmnUE+IlbjDMIuiwyGi6GP7y1txU/zMGbbcIHi9N1O/C/8P\nmn09YKamE0oK1SbiDiUvl9UMKoyTPMeX87mB4pZGHqtfqWzVJXBab0HSuaRA\nO1RCsAc8GYe6XCymQM8n2PL/kLgYN4wT5rsftnbiJdLW7cz+tNNAuq4EV5th\njyStR744t03WcNDBeSitkgC4edqVgyyakV1ICV8upnA/jwe9ZF7ymPdwz94N\ntOZD6zDiLPtCY7hv8e4R+FZevi+dS6bgIqbp9dNjmObCmDIQgfuPI20hKDhR\n+tlxbvk9TY1Rf4BTiYnAxM/ddcKn6GCPiz4UM+xYrSA3a4RUnjVH5rbbA7YG\nSVz6MXaC8DqctDOpj4jKAwiOVfVmvWPE069dLzwDZ2PWmSB/TwzpWisIkjpo\nMUpxGWjTI9MQmhsOtej/RsllWXxA7tWkIcfYzcuOuaB1o1AXvcZJmnGE89pv\n97R2R3gI+3yTLZWDxcLN2OA8HtikDWhVDv2JhfH2LGibbcpxmhxwxTw3cSy0\nutYJu11GU8vtyA5RqHE3ifdCGbo5kBcvUHdRVlVaocd54fZsx7QeJh/3gPja\nRGTg\r\n=RhwM\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCLF9f6TLc5lMhg8L5QPEHv++0u4jRODOs/0IZzM88M3wIgb99vFzGXrHVZb2lWM+YC46Mj0B30wzYnFaYJOks0RfY="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ts183718869",
+        "email": "183718869@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ts183718869",
+            "email": "183718869@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1811-test05_1.0.1_1621308437468_0.7534876261369907"
+    },
+    "_hasShrinkwrap": false
+}
