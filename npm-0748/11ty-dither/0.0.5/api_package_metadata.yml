@@ -1,0 +1,63 @@
+{
+    "name": "11ty-dither",
+    "version": "0.0.5",
+    "description": "**Not Ready for Production**",
+    "main": ".eleventy.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "npx eleventy --serve",
+        "production": "NODE_ENV=production npx eleventy"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ShadowfaxRodeo/11ty-dither.git"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "dither-me-this": "*",
+        "jsdom": "^16.4.0",
+        "node-fetch": "^2.6.1",
+        "path": "^0.12.7",
+        "sharp": "^0.28.3",
+        "shorthash": "^0.0.2"
+    },
+    "gitHead": "5a5ef26d9a9b6123a50591a801d2645fd8536b45",
+    "bugs": {
+        "url": "https://github.com/ShadowfaxRodeo/11ty-dither/issues"
+    },
+    "homepage": "https://github.com/ShadowfaxRodeo/11ty-dither#readme",
+    "_id": "11ty-dither@0.0.5",
+    "_nodeVersion": "16.4.0",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-zXucKmpsDwXrZpiuFBMcb26QATw3S4GgCAZJGXElVnO6cQBhDq+fhAF6B6RS9FeUn5s5NvaoaohNwrhlzV5Ptw==",
+        "shasum": "bc995810dac998ed9533428123033eaa0474ede8",
+        "tarball": "https://registry.npmjs.org/11ty-dither/-/11ty-dither-0.0.5.tgz",
+        "fileCount": 4,
+        "unpackedSize": 11106,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJg4xmUCRA9TVsSAnZWagAAkSEP/RByGmioDenIfnuO58m4\nUKtFTx02f+XT4FYfckmus0kkQENWXHCiE9USuEH0FxW6dhh0lOhPkLW7HF5r\nBn5AAyAUy7AEipTEtxfaTYtDG2C3rgliEENr7fZ66tMkz+4fndSq44VYuJpc\nSJ7HWKk5Su4kOGKZoS1LPlw8oG25lj+Y7W6GZlSfzLfs4lkXoah4IWE0zT5T\noAXx4sN7tEm+5qgDczq2fSrhrchqhd2w72WqVZIPZ5/ZXAdaASn+o1hujUzZ\nXXCukeOGAmKCBaqhjrcvfbrzwWGRVvHK+7wgSwSrwweXo6ARJ0hULzW2GSye\n1rw8apba1SWiBOJMTd2pkXJ6+GK6fmrw8pa8lPs1I0ONZHz4as5IvwszqdjE\ntCWz477OZuUqlZC8SMgHmaOAy5f21ImrH+Y8/+X9l8hedkP+f0cEjpJdJryM\nK38M4jxJMdMmsM3Tx19uAD1BNPuC4B43hRxowth7Aej+dU1LlkSUWWebmru7\niOzHC8A+gPv9Y1uJ73aFo8cSdOVjAfZQMcfFpPvX1rN3O1rLDIWAu4o83nZf\n9/XgBhqW7FKCRajJfr8explW7981ysUOammST3gQFtN+5S7I5TqeyHqTOL2D\nDVpBMmBIAXsX0QzPgPN+twxkyEGB+UjvmhNkBRxvREQ5wjj+syD+o31uOS9h\ntZNb\r\n=PfZY\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD4IM4E9zmN9wIIJzrE93UHgB9VlGYOPmQzYmi5HsgAGwIgG2TQQbdWiXiqczgtFpwKwW7mPBaPGaT00ylaHksbek0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "shadowfaxrodeo",
+        "email": "shadowfaxrodeo@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "shadowfaxrodeo",
+            "email": "shadowfaxrodeo@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11ty-dither_0.0.5_1625495955849_0.4597929738955031"
+    },
+    "_hasShrinkwrap": false
+}

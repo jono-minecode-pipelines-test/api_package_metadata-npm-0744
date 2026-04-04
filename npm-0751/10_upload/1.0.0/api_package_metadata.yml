@@ -1,0 +1,45 @@
+{
+    "name": "10_upload",
+    "version": "1.0.0",
+    "description": "Testing upload on Npm",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "10_upload@1.0.0",
+    "_nodeVersion": "12.14.1",
+    "_npmVersion": "6.13.4",
+    "dist": {
+        "integrity": "sha512-jpE4+Sbd0bYMwhdB4wm98/kwvC4yoGe9ak393Aba9QNkstA9129Jv8nalgcxZw2+a+en97+MOjkmZ8/jGEOlig==",
+        "shasum": "b4b51a54c8cd6d7e95794067c18b16c2235b6f24",
+        "tarball": "https://registry.npmjs.org/10_upload/-/10_upload-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 269,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJecxt8CRA9TVsSAnZWagAAzcUP/2amXTPawuRXIe/E7561\nFK1s9BESfczVZl/w21i7oMHNrLji9yNm1eGFLTGt5TwQxFIsVWJilVaFVanG\nh8+GUfTvIdWdvJwpoQ51ul4FdwDAmr/o2v5O5PaJK4bxmYzhN4pWCiSiCb7/\nzwTkBLugsBCqyiAEK4h/hh2QLXYM0D3M5hy1dmIIq39Qri9IBrq3Uec4Knhl\nFZm8WJjw+5DJnqE8aSDwvxBgrzjSEFlbGJN2fmndNJcNt6RBLhUyNhMU4gTd\nWH2z6kSUObfjet6bicF/2JIcsafjdRFAv/CZzdxPDCOsLUjKWUVBrOChHPwN\n5N/8x1ehUpgSvM0+aZjJh0rrsIGmwq2uFW+HPCJHoj1dZY6ZoC7Wk9bcNBCQ\n9AmHJAiSmB2gNzxaU1pzj8O2MtqHWlNNqrUNeuDWXvRzVOl9pJPYTqn2rvI9\npKn1u2rG4gSGzQhGRnXyLGXLaB0OJF/jDacbWK7nlsGz8JQ1CjOD2XBg0dfw\nNpitPgof4VkVPzKgyrcj1PlXJtrhZIkI8MOg/RNZ/JHdgdiugvChsWTGpEkv\nzx1nhxOPiEhr+wku5qIUYHclua1ppuwYIaCquEyQK0ruBtQw90bXIBfb8NO9\ntdxnsDs4Hl4CmGggVGoiP984n41sTw0ImHo1y8VeWL9IAxXtD8lVQmuaXa/D\nCJvs\r\n=IBVm\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDIb2bl2j2jVNp27kMVTtDD5P39rb6kUu7dcxbdCVocvgIgWuxxlA21AQ4TNOQvRHBqWPhCHsC5v+9M2goBpBPUskk="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "xdevs.testing",
+            "email": "xdevs@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "xdevs.testing",
+        "email": "xdevs@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10_upload_1.0.0_1584601979821_0.24746340231614394"
+    },
+    "_hasShrinkwrap": false
+}

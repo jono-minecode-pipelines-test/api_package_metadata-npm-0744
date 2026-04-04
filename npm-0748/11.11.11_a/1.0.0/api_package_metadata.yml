@@ -1,0 +1,45 @@
+{
+    "name": "11.11.11_a",
+    "version": "1.0.0",
+    "description": "",
+    "main": "dome.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "11.11.11_a@1.0.0",
+    "_nodeVersion": "16.11.0",
+    "_npmVersion": "8.0.0",
+    "dist": {
+        "integrity": "sha512-6QQKekf5H3U7ZGBZ43vXMhBSvUJHWNgQDwflniSM6p/6cQC1w8QhCu2TH43YEQcQHnxm4wpWRKz+3BCdaoqBCg==",
+        "shasum": "fe5fa6492dbb63c19354166e54e5adc0dba65620",
+        "tarball": "https://registry.npmjs.org/11.11.11_a/-/11.11.11_a-1.0.0.tgz",
+        "fileCount": 54,
+        "unpackedSize": 23862,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhk23/CRA9TVsSAnZWagAAv2UP/ioFVb+IZSHuVy8ud63V\nT814w+3tByE5gqPe90/B3vwJ0t+4wKdSO9l6TqgOCVilBjQR3rSw3WNAWUW4\nFUDA0o/4gdBFu6/HITg0zx5ezVnr3jaDBC7tgaHaXn883K7yXntHq5zF7kpM\n2OvQHy6HvCae+m5Nswyvoas5XX/yrWr7nNMBUiwVzQqA98so+nigo1/MyQap\n+18JtEH+BWGDt/aXi5Sf3vg9jCe0NNzBDIgwlM7z4LnGZlSkBWLVkw0Elr0h\nsCiXrSMKvOECYuXW20IJwcRoafrp56fUlvN6NXyD1kiU2o6xGSf1JFoMebg5\nBQfA2tNkfJXQIuK9jxw9UWOjrt9Z62yN9Dn1ruuC+xIRv+NLMRWRvuA3Zvs2\nDdU02MWHHyq4UTR+WjCf0xSimyhhYlRvGCKjDWFDoQgK6VjAnwgqtZW5V3zX\nqmEfSg0h1tpKBfSq2apqOrbqUk84GoAUez2aFaKQmsXgyrVAUPctaO9JQVv+\n41gxMPx++5RogHrUHWKQ+t/DFKrA1QzlWc8An4ixeypQdiCCNKxggXWPYEEL\nMB9w4gHVF1ymX1vzQvBvzpuSwNreJ3jyRMW46rnyFK+lmlGdVNn6Y1b8qiGC\nz8uhJDMM1lITOTDaf7D7nQZED1YM5efDVlxfgy07z1wHa322Fw1gmbqttCdo\nPd6W\r\n=I20v\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD65Ex90lUlCUjZ+m1K9As66f9J2gNnnKgKAtZvMT2S5QIhANV6McykJIQIBrrAo/2cOU6YAsU30/YiCbzv+NuTbyX+"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "zhangqian000",
+        "email": "3459697331@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zhangqian000",
+            "email": "3459697331@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11.11.11_a_1.0.0_1637051903764_0.4591745807724501"
+    },
+    "_hasShrinkwrap": false
+}

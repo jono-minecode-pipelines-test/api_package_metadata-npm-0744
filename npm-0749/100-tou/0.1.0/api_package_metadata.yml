@@ -1,0 +1,77 @@
+{
+    "name": "100-tou",
+    "version": "0.1.0",
+    "private": false,
+    "main": "dist/mylib.umd.js",
+    "scripts": {
+        "serve": "vue-cli-service serve",
+        "build": "vue-cli-service build",
+        "lint": "vue-cli-service lint",
+        "lib": "vue-cli-service build --target lib --name mylib ./packages/index.js"
+    },
+    "dependencies": {
+        "core-js": "^3.6.5",
+        "vue": "^2.6.11",
+        "vue-router": "^3.2.0"
+    },
+    "devDependencies": {
+        "@vue/cli-plugin-babel": "~4.5.0",
+        "@vue/cli-plugin-eslint": "~4.5.0",
+        "@vue/cli-plugin-router": "~4.5.0",
+        "@vue/cli-service": "~4.5.0",
+        "@vue/eslint-config-standard": "^5.1.2",
+        "babel-eslint": "^10.1.0",
+        "eslint": "^6.7.2",
+        "eslint-plugin-import": "^2.20.2",
+        "eslint-plugin-node": "^11.1.0",
+        "eslint-plugin-promise": "^4.2.1",
+        "eslint-plugin-standard": "^4.0.0",
+        "eslint-plugin-vue": "^6.2.2",
+        "lint-staged": "^9.5.0",
+        "vue-template-compiler": "^2.6.11"
+    },
+    "gitHooks": {
+        "pre-commit": "lint-staged"
+    },
+    "lint-staged": {
+        "*.{js,jsx,vue}": [
+            "vue-cli-service lint",
+            "git add"
+        ]
+    },
+    "gitHead": "cebe9ff1ba9ce50a4b6c7a88a65ddf12112660aa",
+    "description": "## Project setup ``` npm install ```",
+    "_id": "100-tou@0.1.0",
+    "_nodeVersion": "12.17.0",
+    "_npmVersion": "6.14.4",
+    "dist": {
+        "integrity": "sha512-aCiVGS0sYtBA3feig8qpvxBvvyTA0RmvI/zgXDH4PjHbdLqsrrEVtwfGXtcm24LvjD0TA5pq1hqsArjcLJHAAQ==",
+        "shasum": "ffb6e55796800bff572bf13a01ddbf0e38e0fb0f",
+        "tarball": "https://registry.npmjs.org/100-tou/-/100-tou-0.1.0.tgz",
+        "fileCount": 25,
+        "unpackedSize": 96814,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfN14zCRA9TVsSAnZWagAAJcsP/0IbZ1CEVoub96gsGCkj\nb29uvAeGkEk3Hpf85/a+byyJDnj/IRW62emizCYVCIJ/6Idfcz+Ji+WSme/K\nyncH/c0uqK9lN+47nZOo/L4v6Rkq5PD7RivJtw+GXqnVDZ/scH4EDi8dseP3\nEkgs0ZLyCv5k8CkjtRLd5PpM+vtVJeH6uJWbM9XqjDYs5cITrJNN1rMuuJ9l\nEZ2SlBLxrC1zqJZKWy3Ywc0oDeZJbX4ThviCPs5VseXiDPBjL3qhL65SNDIc\n5ncnKUm5ZELwctkKN1ekDVjTq1/wwFtLWlFQQslmKwOv79Qho2VedcxJwdCS\n0qozJTOQ+bRcn7aSqaGjjyX5nfx3tJy6riXvFeD421m9Vj/+6ylX2Dw21zpz\nfZRHXx2LBRU64Q0+v4y8GOkEBPxCDl8qplZiV8xyFgclklh0mbwcIPKJU8j3\nD5ae+B5Zcc3R6TjaV1ZuZPc1DI++i2XjBmRJl6THZAvayZrj8TvrkYZ3agil\n5JdhR2m5yapFgoQ6ZuwH4YpiLv3jUACub8VpNLXWWea+gzEDx62bzhVDcz/q\nOKrerUHmg3V2H/e08pOJ8R6pBjdNJkYzRJbh1uSb4KCPdMVhcYPZeD2BEbqn\nnh6nBa1dTQNeaXEQ88R4UDTtHZkx34zKShVbJZHNtyC/v1YugTx3YZsDkCTi\nPfh7\r\n=N5P7\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDzD79nknOv1lvpdVoBm/o2da1Nry8C8H1NJsGrygo5EwIhAOHfCzjWI1QmBtgSls3MyEQBEtlg67CsVhnbAEpBU0Zg"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "weiwenhong",
+            "email": "352957198@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "weiwenhong",
+        "email": "352957198@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/100-tou_0.1.0_1597464114927_0.9523417731620896"
+    },
+    "_hasShrinkwrap": false
+}
