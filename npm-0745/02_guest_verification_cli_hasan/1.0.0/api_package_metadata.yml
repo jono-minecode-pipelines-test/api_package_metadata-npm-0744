@@ -1,0 +1,52 @@
+{
+    "name": "02_guest_verification_cli_hasan",
+    "version": "1.0.0",
+    "description": "This will tell you which guest is in your list or not then print a comment to the user",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Maaz Hasan"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "02_guest_verification_cli_hasan@1.0.0",
+    "_nodeVersion": "20.13.1",
+    "_npmVersion": "10.8.0",
+    "dist": {
+        "integrity": "sha512-lEknfH9sKSXk+61d1Q5EPbvzbC9hJkXGX6kObIdTnfJdSRDOO5/yrAIWfJvQeQv2sUBpusITM6gz006NpzghfQ==",
+        "shasum": "c83f43049a1276da8746538c6cf36e2cf86ba6e9",
+        "tarball": "https://registry.npmjs.org/02_guest_verification_cli_hasan/-/02_guest_verification_cli_hasan-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15571,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDeLrRw6rPMKlv/1WcIuhTu2UKvzq415CkBULH7/uU95QIhAO4yLBb5nIVY1GLSnthusyzdfQylYq+qVmvMfxuigZ0p"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "maazhasan",
+        "email": "hmaaz344@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "maazhasan",
+            "email": "hmaaz344@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02_guest_verification_cli_hasan_1.0.0_1716313546086_0.5896520983875746"
+    },
+    "_hasShrinkwrap": false
+}

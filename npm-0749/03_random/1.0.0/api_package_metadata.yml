@@ -1,0 +1,45 @@
+{
+    "name": "03_random",
+    "version": "1.0.0",
+    "description": "",
+    "main": "random.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "03_random@1.0.0",
+    "_nodeVersion": "12.14.1",
+    "_npmVersion": "6.13.4",
+    "dist": {
+        "integrity": "sha512-wq2kmtOLZfEiM+AsKsQ6dt+i0N1dNvJjKJ03pB+NWe06veTz90Zw85/Eg23fBCr/4A6/61oUa0k5TNgHxt/XzQ==",
+        "shasum": "36da5af22a3f09963f229254356f17b55d821b4c",
+        "tarball": "https://registry.npmjs.org/03_random/-/03_random-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 443,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgo79bCRA9TVsSAnZWagAA+DIP/RTKqgLFEPGCsmCWt43T\n7sInP4Ytpw7TGYkkvpJ0kvYWYyLVposeq4rzSJPkMHWoZhKKE3SA110OSY1p\nXuN6vMPCMz5QoQ+FZRC+VMiZHslx2mcxxrylV/wx6oK8AJAfObFsseciGtg+\nsBrveu5/Y1QZOzwibIGZNrZ3cnLFGxZ3tRXLnOVxOP3W+q/TKJzRGOZnXlPN\njwmL3/+/8kVMX1lLAomd/qydG0XJbqiEumrycE/WIAc2jcCw0EZGDMYe7t1g\n1XX4Q56zbKBf4JpB00V2XWdn2+zizmKFyI87rQJpY09iWCIu0W4yBNXTgykc\ngaxvt/BDGE3MlLLm0x4jIwY6vnG1TdDKRO5GMA9XNbfqUIJXrl2AOIJ0JVDD\nTb4aqB/t6NJMv8l+JqAfsRIXt9du6Chy2B75LxEohT135pGHmWusxBQQOn0e\nAx123ut1CeaAN49MZCzcfKKdOx/LZaTsuqvwNjpjBlNLtJWiKNYi9wCxjyDw\nEzjUI/typrzdD5q7S8u1OIDcWLKZ0YeEvVDUZo2Xz4ccM/lWK5IFIM62Csmx\n0f0qhQZSpB0WL3osi2rpG6r01MZCPHcZxdDxfZyrpY60Pw+BaYB2chzb4gsr\nPy94SiBkI1F2ZF1UzJA+VaoYXEpufZO4YtT7imkZphDI+h+PLPrB7s+/oGos\nQyRF\r\n=bker\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIBzH15xrZ8ntk5LeU4IC6XLL/aDPLDBSn8k/U9WKn2e9AiEA24f9jV24N7knbEOcRy4F2Qc9eHWBGLprq4hHWmWXWO4="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "beautiful-girl",
+        "email": "2528997433@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "beautiful-girl",
+            "email": "2528997433@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03_random_1.0.0_1621344090591_0.49903528831263166"
+    },
+    "_hasShrinkwrap": false
+}

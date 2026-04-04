@@ -1,0 +1,54 @@
+{
+    "name": "01e21-calculator",
+    "version": "1.0.0",
+    "main": "main.js",
+    "type": "module",
+    "bin": {
+        "01e21-calculator": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "01e21-calculator@1.0.0",
+    "gitHead": "c507d21ec25a8a4d5d18bd63ef24437de98391ee",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-oIbwrSWKcb8iTlWSrpKznEVECMidoKA/h7fbv/wmzgqSNq9BbhzFH64OJO3yu1Tiy5GOB+sSSKcpVDh1HKQXCw==",
+        "shasum": "a910ca8de221721b0726d7c5ae8d3e9c8ff61698",
+        "tarball": "https://registry.npmjs.org/01e21-calculator/-/01e21-calculator-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14378,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDHlpgwpo3Fvg7RlDTn51kp/blQAPBCy8vltu7HoiSl8QIgZebF3lA5vQYXquz81eEF+M9ROn+1KRbPqLywImKI+X8="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "zohakhan",
+        "email": "zohakhan11004@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zohakhan",
+            "email": "zohakhan11004@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01e21-calculator_1.0.0_1710920525982_0.4812184164444986"
+    },
+    "_hasShrinkwrap": false
+}
