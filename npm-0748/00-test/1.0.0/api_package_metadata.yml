@@ -1,0 +1,43 @@
+{
+    "name": "00-test",
+    "version": "1.0.0",
+    "description": "",
+    "main": "dist/webpack-numbers.js",
+    "scripts": {
+        "build": "webpack"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "lodash": "^4.17.4"
+    },
+    "_id": "00-test@1.0.0",
+    "_npmVersion": "5.5.1",
+    "_nodeVersion": "8.9.3",
+    "_npmUser": {
+        "name": "eddiejones",
+        "email": "eddieeddiejones@gmail.com"
+    },
+    "dist": {
+        "integrity": "sha512-rWiOyHI24fe2MqjiNzKfMxrTsXYfZ7CTZqDJNbTP6/cgWhQfytlxxAi7+Gevu4LuOEBbWMCjAaLtzQDEWCQELA==",
+        "shasum": "87d40d69aac238428e46fc6b17a2af84c49686e0",
+        "tarball": "https://registry.npmjs.org/00-test/-/00-test-1.0.0.tgz",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDc9TUV1IwfoDlvJJXF+saG5pb0UO3z1V01ARi/GQy7uwIhAOM1k7MSKv8+qLRysWZqeMlYjiyrXI8zRam+aPi9A6JV"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "eddiejones",
+            "email": "eddieeddiejones@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/00-test-1.0.0.tgz_1514518877810_0.4351237171795219"
+    }
+}

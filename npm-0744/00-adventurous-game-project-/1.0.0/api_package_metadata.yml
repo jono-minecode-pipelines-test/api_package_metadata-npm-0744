@@ -1,0 +1,57 @@
+{
+    "name": "00-adventurous-game-project-",
+    "version": "1.0.0",
+    "main": "ad.js",
+    "type": "module",
+    "publishConfig": {
+        "access": "public"
+    },
+    "bin": {
+        "00-adventurous-game-project-": "ad.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "keywords": [],
+    "dependencies": {
+        "inquirer": "^9.2.20"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "00-adventurous-game-project-@1.0.0",
+    "gitHead": "27512a32d94e5079375840be91744276ee934ba4",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-uXNQpeiBskOVHSSL3kvYNQYuRjuxUTKdTY9pMHelpap+GR9kwhFgdHgHVNa52nkmejK676bvWx9mjpV90/C2pQ==",
+        "shasum": "12c190123093583bb0845212024999719202f196",
+        "tarball": "https://registry.npmjs.org/00-adventurous-game-project-/-/00-adventurous-game-project--1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 17372,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCjVeZpej8X96edY5jLcKTvkRe77o6GrFzNgV8pM6eYrQIhAJm2wdlitpjQQk4J/dJ8ikgxw1Dfx47ycOimyCCSAh0g"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "dr-minahil-hamza",
+        "email": "dr.minahil16@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "dr-minahil-hamza",
+            "email": "dr.minahil16@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/00-adventurous-game-project-_1.0.0_1715422461664_0.7364718400808217"
+    },
+    "_hasShrinkwrap": false
+}

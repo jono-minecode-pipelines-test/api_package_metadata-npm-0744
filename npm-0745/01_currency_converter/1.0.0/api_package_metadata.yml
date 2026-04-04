@@ -1,0 +1,51 @@
+{
+    "name": "01_currency_converter",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "01_currency_converter": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.12.12"
+    },
+    "_id": "01_currency_converter@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-yrLSs524YCNPvT1SQywplwJGaZLi/GfqDeKW+44Ao//z4Npr5buqObDnu448nHDaGyyi5oTVmnM9ieAPVbrl4A==",
+        "shasum": "55f753b99dd00f541f11d78d950787763020f38f",
+        "tarball": "https://registry.npmjs.org/01_currency_converter/-/01_currency_converter-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 13617,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIF1IYXZCeIJhNLS0FXaCgMEj9567LAIFxt2/GHoEEyKfAiBMRuJJ8Elsqq8fg9kRLFqubaWTLMOkpHW5T3kZgQU5QQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "srafay.22",
+        "email": "srafay2021@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "srafay.22",
+            "email": "srafay2021@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01_currency_converter_1.0.0_1716484144340_0.4125522510433992"
+    },
+    "_hasShrinkwrap": false
+}
