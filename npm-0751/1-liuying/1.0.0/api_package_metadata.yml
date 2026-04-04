@@ -1,0 +1,44 @@
+{
+    "name": "1-liuying",
+    "version": "1.0.0",
+    "main": "index1.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "_id": "1-liuying@1.0.0",
+    "_nodeVersion": "12.15.0",
+    "_npmVersion": "6.13.4",
+    "dist": {
+        "integrity": "sha512-ydNvcI79LfXkmPCk9O1MlF6bwysLkO3eLYxvyzCwfB1K34R43tBieNyfGOhgVdR/+FkpRFGPI9x+rtu92yvkRQ==",
+        "shasum": "4ecb766713149d8881290c9f3e5bc28a40d63537",
+        "tarball": "https://registry.npmjs.org/1-liuying/-/1-liuying-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 8319,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJeRPcECRA9TVsSAnZWagAA5ZsP/2D5JDEF2FjZxJhNwgr5\n3U0Fl67JuUGwdz2GN5MF4AsPlMKaGab7TQ4G0M/IWSDQjInzAAttBKnZhdAn\n3n8VBukcXzzGjmRc1uI/sVxRpob1u/oHTClMVOHpEqhzTYuXDGE5ZnFxK1R/\nEoGNDQ99GQFx0qgiD0Z43Zaq3xv4emDKdrZ5xR2FHZ1lBApevVYZuEO4IkdH\nmx63hRUnt2C4XgaupycYucYb0H2kGSScendpn09gSJzIjfHHSOUNOhS1KUHw\n9cK0mUmErwtNb0Vvwf8Rum1hlR+iNzL2iD3I2WOyiNb9HnFULqfeGorc6FEu\nEkQobSg8cyEZr9cV92j4b5b4UewJ3SYlzbVgy6+SfxvPoJhzq3i4m/24x6S+\nfF07l1TtO3TLw0HEJv/Wa+DYwmeagIBpnvEh4fsJua8YfmSu9PtV0JBsxOwW\nhiP/m11o7SSZvo/mYmq1irZgAu8THP4dE19WhwTNgRIgPq7Sab/aZ0/arn2W\nSaOunRqH4NlQtrMi84gdKwmA0FCeeXedMw+0Quecu0w1NJhJs3nVpBP1wEnV\n00aspHy4EE0TIHQo+lylA6JnXkRVA2CIKUHloE0Q4/FsjALZWmH+OHZaF8Se\neiqLh+th3IyWdDEzEhAeLOfK4U1+olFFkD04+aA9QuWd1ARqFuHgvna7iggF\n07zH\r\n=4Qqa\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIBj85MdFKUBOcGKF4I1wUdYl21oLA4iPz8YmX/hq0t6RAiEAijdvdpXnvhMir1o21ja10co+Y3jmFMJgUOfvPIYyluE="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "liuying0228",
+            "email": "1273154487@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "liuying0228",
+        "email": "1273154487@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-liuying_1.0.0_1581577987680_0.5707620691314104"
+    },
+    "_hasShrinkwrap": false
+}

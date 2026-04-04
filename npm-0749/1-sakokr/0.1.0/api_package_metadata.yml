@@ -1,0 +1,70 @@
+{
+    "name": "1-sakokr",
+    "version": "0.1.0",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
+    },
+    "dependencies": {
+        "next": "14.2.3",
+        "react": "^18",
+        "react-dom": "^18",
+        "takoland": "^1.2.9"
+    },
+    "devDependencies": {
+        "@types/node": "^20",
+        "@types/react": "^18",
+        "@types/react-dom": "^18",
+        "eslint": "^8",
+        "eslint-config-next": "14.2.3",
+        "postcss": "^8",
+        "tailwindcss": "^3.4.1",
+        "typescript": "^5"
+    },
+    "description": "This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).",
+    "main": "index.js",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/yeniwana/blue.git"
+    },
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/yeniwana/blue/issues"
+    },
+    "homepage": "https://github.com/yeniwana/blue#readme",
+    "_id": "1-sakokr@0.1.0",
+    "_nodeVersion": "20.12.2",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-iOnVUxQrubBneNGrJQlMMV0KxQI9e7/Orcgvntb7ymRWQQ/MolSkO7EVZCX6aZ5tfarjR1AL9BoWv7ikM1QXVg==",
+        "shasum": "d6d7e5ffd7cbdecba0308b50da58838ff42cc76b",
+        "tarball": "https://registry.npmjs.org/1-sakokr/-/1-sakokr-0.1.0.tgz",
+        "fileCount": 13,
+        "unpackedSize": 38558,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCHaOApHBs0fsnNRTPyLBzFeLKzCUC1C91YlA2/WgXlAwIhAPFnlwb/033aee2Burm/JY4bvEK0l/I63zs4vZr5FaQN"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "yeniwana",
+        "email": "aimsethit@ccmail.uk"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "yeniwana",
+            "email": "aimsethit@ccmail.uk"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-sakokr_0.1.0_1714980782611_0.37882376456946654"
+    },
+    "_hasShrinkwrap": false
+}

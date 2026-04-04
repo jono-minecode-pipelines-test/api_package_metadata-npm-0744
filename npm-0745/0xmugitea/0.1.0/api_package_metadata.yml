@@ -1,0 +1,71 @@
+{
+    "name": "0xmugitea",
+    "version": "0.1.0",
+    "scripts": {
+        "dev": "next dev --turbopack",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
+    },
+    "dependencies": {
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0",
+        "next": "15.3.2"
+    },
+    "devDependencies": {
+        "typescript": "^5",
+        "@types/node": "^20",
+        "@types/react": "^19",
+        "@types/react-dom": "^19",
+        "@tailwindcss/postcss": "^4",
+        "tailwindcss": "^4",
+        "eslint": "^9",
+        "eslint-config-next": "15.3.2",
+        "@eslint/eslintrc": "^3"
+    },
+    "description": "This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).",
+    "main": "index.js",
+    "author": "",
+    "license": "ISC",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/0xmugi/teamugi.git"
+    },
+    "bugs": {
+        "url": "https://github.com/0xmugi/teamugi/issues"
+    },
+    "homepage": "https://github.com/0xmugi/teamugi#readme",
+    "_id": "0xmugitea@0.1.0",
+    "gitHead": "36c1fa8d6af9bf2709318e254cd23b56bb13859e",
+    "_nodeVersion": "22.13.1",
+    "_npmVersion": "10.9.2",
+    "dist": {
+        "integrity": "sha512-N+g/79h2mP+ek576ypb7WZPxYbfYcZRQx84odxHtKrgloFawPd+Un9y6F8t+nb3a6TI8ZWLcjNAEsMCLymiyYg==",
+        "shasum": "8322d48d54a13220045fd51d943d8987bbb2cd7e",
+        "tarball": "https://registry.npmjs.org/0xmugitea/-/0xmugitea-0.1.0.tgz",
+        "fileCount": 15,
+        "unpackedSize": 38172,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCICN1V92YVVrz0gQZmtHDh2FeftS08hmx0A6CdLCyNQ5CAiEArKOFlLzhpKWiIQ9EpJxaOUu5GqiW56qRehBcsiQUSRk="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "gilangcahyadi",
+        "email": "gilangcahyadi02@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "gilangcahyadi",
+            "email": "gilangcahyadi02@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/0xmugitea_0.1.0_1747142286904_0.09082695891007186"
+    },
+    "_hasShrinkwrap": false
+}

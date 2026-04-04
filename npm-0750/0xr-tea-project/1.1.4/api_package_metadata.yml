@@ -1,0 +1,71 @@
+{
+    "name": "0xr-tea-project",
+    "version": "1.1.4",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
+    },
+    "dependencies": {
+        "react": "^18",
+        "react-dom": "^18",
+        "next": "14.1.4"
+    },
+    "devDependencies": {
+        "typescript": "^5",
+        "@types/node": "^20",
+        "@types/react": "^18",
+        "@types/react-dom": "^18",
+        "autoprefixer": "^10.0.1",
+        "postcss": "^8",
+        "tailwindcss": "^3.3.0",
+        "eslint": "^8",
+        "eslint-config-next": "14.1.4"
+    },
+    "description": "This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).",
+    "main": "postcss.config.js",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Shymp4ck/0xr404.git"
+    },
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/Shymp4ck/0xr404/issues"
+    },
+    "homepage": "https://github.com/Shymp4ck/0xr404#readme",
+    "_id": "0xr-tea-project@1.1.4",
+    "gitHead": "fb74853d9d00d72d1520c5f7ea6315b591b26175",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-SMY3irfFpOkv/4Rq+mWccEHn78rPEx2gQf5rGqoUf2cvBhUnUnX1mgu0txCNsrB1t+zD4xJkQj8F3RRwjqubYg==",
+        "shasum": "c1991cae10c369a039c637077d055da3a075c8e3",
+        "tarball": "https://registry.npmjs.org/0xr-tea-project/-/0xr-tea-project-1.1.4.tgz",
+        "fileCount": 13,
+        "unpackedSize": 38555,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCt6beqfi7TTxr9fqO0zaBm4aXSSd/dLpN3nxIiJtv45wIhAPKW+8i/rp5GD5jf/DaeCflcZNrg/0nCy7LRLe2L2OZr"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "0xrhmn",
+        "email": "rhmnhsim@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "0xrhmn",
+            "email": "rhmnhsim@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xr-tea-project_1.1.4_1712012556262_0.6918931780727209"
+    },
+    "_hasShrinkwrap": false
+}

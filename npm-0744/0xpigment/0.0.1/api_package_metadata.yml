@@ -1,0 +1,132 @@
+{
+    "name": "0xpigment",
+    "version": "0.0.1",
+    "description": "Component library of web3 projects to speed up your development flow.",
+    "author": {
+        "name": "Nestor Bonilla"
+    },
+    "license": "MIT",
+    "private": false,
+    "main": "dist/index.js",
+    "module": "dist/index.esm.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "storybook": "concurrently 'yarn:watch:*'",
+        "watch:storybook": "start-storybook -p 6006 -s public",
+        "watch:tailwind": "npx tailwind -i ./src/tailwind-input.css -o ./src/styles/tailwind.css --watch",
+        "build:tailwind": "npx tailwind -i ./src/tailwind-input.css -o ./src/styles/tailwind.css",
+        "build-storybook": "yarn build:tailwind && build-storybook -s public",
+        "build": "rollup -c --bundleConfigAsCjs"
+    },
+    "eslintConfig": {
+        "extends": [
+            "react-app",
+            "react-app/jest"
+        ],
+        "overrides": [
+            {
+                "files": [
+                    "**/*.stories.*"
+                ],
+                "rules": {
+                    "import/no-anonymous-default-export": "off"
+                }
+            }
+        ]
+    },
+    "browserslist": {
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
+    },
+    "devDependencies": {
+        "@headlessui/react": "^1.7.12",
+        "@heroicons/react": "^2.0.16",
+        "@hookform/resolvers": "^2.9.11",
+        "@next/font": "^13.2.1",
+        "@rollup/plugin-commonjs": "^24.0.1",
+        "@rollup/plugin-node-resolve": "^15.0.1",
+        "@storybook/addon-actions": "^6.5.16",
+        "@storybook/addon-essentials": "^6.5.16",
+        "@storybook/addon-interactions": "^6.5.16",
+        "@storybook/addon-links": "^6.5.16",
+        "@storybook/builder-webpack5": "^6.5.16",
+        "@storybook/manager-webpack5": "^6.5.16",
+        "@storybook/node-logger": "^6.5.16",
+        "@storybook/preset-create-react-app": "^4.1.2",
+        "@storybook/react": "^6.5.16",
+        "@storybook/testing-library": "^0.0.13",
+        "@testing-library/jest-dom": "^5.16.5",
+        "@testing-library/react": "^13.4.0",
+        "@testing-library/user-event": "^13.5.0",
+        "@types/jest": "^27.5.2",
+        "@types/node": "^16.18.12",
+        "@types/react": "^18.0.28",
+        "@types/react-dom": "^18.0.11",
+        "babel-plugin-named-exports-order": "^0.0.2",
+        "class-variance-authority": "^0.4.0",
+        "concurrently": "^7.6.0",
+        "next": "^13.2.1",
+        "postcss": "^8.4.21",
+        "prop-types": "^15.8.1",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "react-hook-form": "^7.43.2",
+        "react-scripts": "5.0.1",
+        "rollup": "^3.17.3",
+        "rollup-plugin-peer-deps-external": "^2.2.4",
+        "rollup-plugin-postcss": "^4.0.2",
+        "rollup-plugin-typescript2": "^0.34.1",
+        "storybook-tailwind-dark-mode": "^1.0.15",
+        "tailwindcss": "^3.2.7",
+        "typescript": "^4.9.5",
+        "web-vitals": "^2.1.4",
+        "webpack": "^5.75.0",
+        "zod": "^3.20.6"
+    },
+    "peerDependencies": {
+        "@types/react": "^18.0.28",
+        "@types/react-dom": "^18.0.11",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0"
+    },
+    "licenseText": "# MIT License\n\nCopyright \u00a9 2023 Nestor Bonilla\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \u201cSoftware\u201d), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \u201cAS IS\u201d, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.",
+    "_id": "0xpigment@0.0.1",
+    "dist": {
+        "shasum": "e706e749e07065b89b98c39f134c0477e4c12807",
+        "integrity": "sha512-x+vDk890//Ffo6pBC8iJveDlmEJu5CUquZB7w8TemMpeJAmOgpOEnQ5p8ExAUPR+c34KmAZkBSfPdzt4L8/C/A==",
+        "tarball": "https://registry.npmjs.org/0xpigment/-/0xpigment-0.0.1.tgz",
+        "fileCount": 32,
+        "unpackedSize": 1118542,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCKkrep4Kl7+kj/wk9L97xo2csNBkJjmejq/ehGj5oBqAIhAK/yXGSFw3neHfAnisBQkbLxVR2e82nH6KIYqAuQ7v9+"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkIPS3ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqmWw//YWkmsCZ0l1wOMlIemiI75J1l7PLxKQ396oEcjEwpD4BSzrNh\r\nAFx7Eflo5aoR/bl2uW1PrzXL+8CWuQdWbaCeSwmsvXn+toCyYGzeYQErHRDh\r\nqOVxcIb8C1AU6KrpaMgyR7S5LV1wMAOIv2VZ8S0u92rnuOypyvExeP43uof2\r\nzJJjAXzZUJ+aLXsTG684QHPjw0/oqibIIt+LXBTIKkbAX6WEw1E4f0YloghZ\r\n95uHBuvgavMOw1RNnDZ5t4qSLz6Y2i1+RjRrs51R8ORAiME64yMde20mlK74\r\nKMW+IeH2sVs2BE8np/FDvPkT7egW3O8s3+0+feCVdEzhM8Q0AatC9vDxAux9\r\nSWm44duapDTVe444uq50eIppnGcn+pb37xZKy6Jy/gfYh/dSuOIb6Ndg5Gy+\r\ns1C4t3quQbu+Vd0HEt63fD8q59Rg6uMoj2n5yI/8hlZjILZbiTwjLWep6o5P\r\ntRvnVcxcEgBBqc4OVmePVgL1EXg6zhCN0X2QIE0DQShqTedFXGYv1VBHszi0\r\nGNAui5P5okb24kaJHksdH7U98WpqRh4Wlmu1jgsV9FDOIsI+DEKU8RAJ2d7c\r\ntR0MeDxnenYWtC4xySvRczIZTZp7BWLbhYaDmZ0atlZidD8lx/Bk0jUu9cYH\r\nZFwjj5tEJ+dSbIhnE6V37tlfBBtNf3KR4Gk=\r\n=FLfb\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "nestorbonilla",
+        "email": "nestor.bonilla.s@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "nestorbonilla",
+            "email": "nestor.bonilla.s@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xpigment_0.0.1_1679881398929_0.5777084959565069"
+    },
+    "_hasShrinkwrap": false
+}
