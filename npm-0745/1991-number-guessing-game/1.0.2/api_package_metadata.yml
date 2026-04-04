@@ -1,0 +1,54 @@
+{
+    "name": "1991-number-guessing-game",
+    "version": "1.0.2",
+    "description": "A simple number guessing game made with inquirer and typescript",
+    "main": "main.js",
+    "type": "module",
+    "bin": {
+        "1991-number-guessing-game": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "1991-number-guessing-game@1.0.2",
+    "gitHead": "0987e64fd27b405ab4c9ebce80da3c9737434af6",
+    "_nodeVersion": "21.6.2",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-XFdUiYVrrjWsIOc5g3KXdyJIy0TxtSDQ9cLSElGsn4dPvjfI3HQOy/1jKOr7mWQjAt+uYJ7Q9M3j26o5AWBs+A==",
+        "shasum": "39cb16e73d77f34c54293d2ffc651c002c9d3455",
+        "tarball": "https://registry.npmjs.org/1991-number-guessing-game/-/1991-number-guessing-game-1.0.2.tgz",
+        "fileCount": 5,
+        "unpackedSize": 14105,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCm1Y2o4sWJJ6rX6ORPjyuBh8NL5zwuLpabSJPdUWU0qwIgY3megtAYyzUw9yz934dgwQalgEj7OzTp0EXSiw0Km8g="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "rubabbukhari",
+        "email": "rubab.bukhari66@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "rubabbukhari",
+            "email": "rubab.bukhari66@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1991-number-guessing-game_1.0.2_1711226476551_0.5184357750129256"
+    },
+    "_hasShrinkwrap": false
+}

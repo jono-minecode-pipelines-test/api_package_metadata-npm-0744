@@ -1,0 +1,52 @@
+{
+    "name": "1sakeena-currency",
+    "version": "1.0.1",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "sakeena majeed"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "1sakeena-currency@1.0.1",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-9aHd9+8+/agMDYvZYzTW/V7Do6lcdL44GppV82Yyb/TNrSMHcvxoCts6AzsBI5v/o9OQaQsXK8xZ9UKAVrASSA==",
+        "shasum": "39608377b6b64315e629b4a57dfdf3b3d6d04ebb",
+        "tarball": "https://registry.npmjs.org/1sakeena-currency/-/1sakeena-currency-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 16200,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHkjy0g9FNqOdKoJ2MMOnRiVOBP5XbhJUia32EN7T8sOAiBcm2sOZd0Yc1paiILc9f5qSKmqotlAD1kpLiIV3JwZlg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "sakeenamajeed",
+        "email": "sakeenamajeed398@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sakeenamajeed",
+            "email": "sakeenamajeed398@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1sakeena-currency_1.0.1_1712007433836_0.26959122015097203"
+    },
+    "_hasShrinkwrap": false
+}

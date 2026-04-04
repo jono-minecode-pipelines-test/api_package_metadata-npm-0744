@@ -1,0 +1,63 @@
+{
+    "name": "1matrix-json-rpc",
+    "version": "1.0.0",
+    "main": "build/index.js",
+    "types": "build/index.d.ts",
+    "scripts": {
+        "clean": "rimraf build",
+        "build": "yarn clean && tsc",
+        "test": "jest",
+        "docs": "typedoc"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/jest": "^29.5.14",
+        "@types/node": "^22.15.16",
+        "jest": "^29.7.0",
+        "rimraf": "^6.0.1",
+        "ts-jest": "^29.3.2",
+        "ts-node": "^10.9.2",
+        "typedoc": "^0.28.4",
+        "typedoc-plugin-markdown": "^4.6.3",
+        "typescript": "^5.8.3"
+    },
+    "dependencies": {
+        "1matrix-stream": "^1.0.0",
+        "xstream": "^11.14.0"
+    },
+    "_id": "1matrix-json-rpc@1.0.0",
+    "gitHead": "846a752f8380d4901287d0b579cb99f2eeebfadc",
+    "_nodeVersion": "22.14.0",
+    "_npmVersion": "10.9.2",
+    "dist": {
+        "integrity": "sha512-P1ml8J7peq62cNrW6PIG5XZ/xTdjSzV2Vtmr0J89qW4UWBBeuUjxXBxrDBgjJxUZRvaM3HPucoUn+lGDj+YFyw==",
+        "shasum": "0fdeb937c329ecc892bb6e770a0516711c517c1a",
+        "tarball": "https://registry.npmjs.org/1matrix-json-rpc/-/1matrix-json-rpc-1.0.0.tgz",
+        "fileCount": 22,
+        "unpackedSize": 25895,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEQCIHs8km0i/5/v0mP45jhq5B1UYDCg+bDUNW3CpAnAUuXoAiA2SwVsjzfQIXvXbyNVQZCLKK/yiYK2qRIhSockMu/rcQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "thanglesotatek",
+        "email": "thang.le@sotatek.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "thanglesotatek",
+            "email": "thang.le@sotatek.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/1matrix-json-rpc_1.0.0_1747031383239_0.4860775406456497"
+    },
+    "_hasShrinkwrap": false
+}

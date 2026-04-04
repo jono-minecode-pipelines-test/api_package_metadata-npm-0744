@@ -1,0 +1,43 @@
+{
+    "name": "1fbcdcb1",
+    "version": "0.1.4",
+    "description": "",
+    "main": "./index.min.js",
+    "author": {
+        "name": "wxsplit"
+    },
+    "license": "MIT",
+    "_id": "1fbcdcb1@0.1.4",
+    "_nodeVersion": "12.10.0",
+    "_npmVersion": "6.11.3",
+    "dist": {
+        "integrity": "sha512-7+wiuV1FWTXj0gaopC9PLmkRcXtP1YeehgEG+PaUOlGfjYPbocDstu1WEeYA2lX1uhC/sdGFJXnj5mPmRg3WHw==",
+        "shasum": "cf7eb4a03cb5ad47f2ab43544c83e90c0555ee7a",
+        "tarball": "https://registry.npmjs.org/1fbcdcb1/-/1fbcdcb1-0.1.4.tgz",
+        "fileCount": 2,
+        "unpackedSize": 149279,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdiI40CRA9TVsSAnZWagAAsCwQAIiNxdOWJn7Fvi1swlrw\n4wMpttGNTQL3g2s1JCj4VvHlVosN7Iko008vjU85ysP/TCGg3SkhOqO21joA\nuFLwDarxvlerOFv5oVtlYXpfh/vb1XRMtu7QAWeqIv95o5M0zaLH0IMpDsyY\nG0Jac1+IuSZWmOob6ib5kWjD+bffqYkS9V4ovlzjfDfbUYXXeSgjkhMkwusE\nvNWtXpWy+ShU5kORGGQitWTIKWJSQO6ff5uXyFCoD/Kl0WwqmlMtaT6LTXVV\nln47M0RZsvXTJ3zhk46UWzsMdBvUAR+KAdbcw+rN86cQyr5/Hhtjcg2nYYIJ\nmPq4pU6RXIXHncP6MMAKmpVtx25jiAv4YiTFOiCbu7qJXlebAPhBgv7RAbrq\nAKN1MQtGSl9gag3KftOjWUKEDB3vgEDbWs/GNl1AzceXOIdqto31WuCMwG35\nzf7YlUtRgOYZ+DBadZZTOJcI2lwE1S9K3nvZUCQC1g/NCjQFsOXworEhfea3\n9gAbbF5yVcoPMHyvoAX3BFrWFRS19Xfv//zZ4lQaFnakbh8w1UIMRuBPkY9O\n9ofsEIP5q4Nn09+6gFo/qdW4O2eUqxEx+1X5UhNrvsdfPIU4wMXOEuhW9Xoz\num9WLMPfvpRrJj4oBDqdUR7RKnUt6AAX+an3EU0gELdv6BGUK8vZ/jXG+Ufh\nlVG6\r\n=zHg1\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCDB1DW8ZzDTmdu+f059Pkgj2385JdDfedOGT4BlcnPaAIgEzJiRK42FZ/sRxtBRynmgFUtEBKqHqEKR8IvcvnPJa8="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "wxsplit",
+            "email": "jaylecn86@gmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "wxsplit",
+        "email": "jaylecn86@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1fbcdcb1_0.1.4_1569230387393_0.5246740136319672"
+    },
+    "_hasShrinkwrap": false
+}

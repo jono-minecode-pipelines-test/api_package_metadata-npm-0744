@@ -1,0 +1,63 @@
+{
+    "name": "1a53a-number-guessing-game",
+    "version": "1.0.2",
+    "description": "\"# project-2-Number-guessing-game\"",
+    "main": "main.js",
+    "type": "module",
+    "publishConfig": {
+        "access": "public"
+    },
+    "bin": {
+        "1a53a-number-guessing-game": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.12.7"
+    },
+    "dependencies": {
+        "1a23a-number-guessing-game": "^2.0.1",
+        "1a2a-number-guessing-game": "^1.0.1",
+        "1a5a-number-guessing-game": "^1.0.1",
+        "inquirer": "^9.2.17",
+        "simple-calculator-27": "^1.0.0"
+    },
+    "_id": "1a53a-number-guessing-game@1.0.2",
+    "gitHead": "1bc6c6ee426df387b14cc0de4e967918227e32d6",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-HM0ALJ/PfyNoKP6I/W6s9GN9n2Ovj0Zr0dEeO1g+16m7rYjwGGZTd92TcjBg2QZbtBtffeFuOUrh/lKqmKeP4g==",
+        "shasum": "2230d239b2742583292b1b15d9449a1b19127ad7",
+        "tarball": "https://registry.npmjs.org/1a53a-number-guessing-game/-/1a53a-number-guessing-game-1.0.2.tgz",
+        "fileCount": 5,
+        "unpackedSize": 13966,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDVBdTwhpr78rpJ6dPGcnBQ5Qwt2ZGPkeDWf5JWfjatjAiAS4AtmYy5duJvaUzA8vKIJbX8eixaGnYiNOLy8C1W/mg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "saweralangah",
+        "email": "princeshoaib825@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "saweralangah",
+            "email": "princeshoaib825@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1a53a-number-guessing-game_1.0.2_1713770925455_0.25817348199237067"
+    },
+    "_hasShrinkwrap": false
+}

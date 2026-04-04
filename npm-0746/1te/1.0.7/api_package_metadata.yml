@@ -1,0 +1,78 @@
+{
+    "_from": "11te",
+    "_id": "1te@1.0.7",
+    "_inBundle": false,
+    "_integrity": "sha512-tqrrLSW8LZrDiGNlkkeprWMvNqvkPQTGVWuAVM1wLtpG43FmzDabhiDg/vkaJDWjm3+K/ET0FQACKzC4mT4ThQ==",
+    "_location": "/1te",
+    "_phantomChildren": {},
+    "_requested": {
+        "type": "tag",
+        "registry": true,
+        "raw": "1te",
+        "name": "1te",
+        "escapedName": "1te",
+        "rawSpec": "",
+        "saveSpec": null,
+        "fetchSpec": "latest"
+    },
+    "_requiredBy": [
+        "#USER",
+        "/"
+    ],
+    "_resolved": "https://registry.npmjs.org/1te/-/1te-1.0.0.tgz",
+    "_shasum": "eb29ef980654d28a92c1c4d7a0a7709e037d7aa7",
+    "_spec": "1te",
+    "_where": "D:\\1te",
+    "dependencies": {
+        "debug": "^4.0.1",
+        "minimist": "^1.2.0",
+        "module-alias": "^2.2.2",
+        "node-fetch": "^2.2.0",
+        "telegram-typings": "^3.6.0"
+    },
+    "deprecated": false,
+    "devDependencies": {
+        "@types/node": "^13.1.0",
+        "typescript": "^3.0.1"
+    },
+    "main": "telegraf.js",
+    "name": "1te",
+    "scripts": {
+        "typecheck": "tsc"
+    },
+    "type": "commonjs",
+    "types": "./typings/index.d.ts",
+    "version": "1.0.7",
+    "_nodeVersion": "14.3.0",
+    "_npmVersion": "6.14.5",
+    "dist": {
+        "integrity": "sha512-Fi73HU/AS2hyjKWQGylOJbgDw4nv5MK/XQglcHFHN36qarDf4FeGXE1Mc0YrzPYmT43rWQS2GL4gdFNi8VErkw==",
+        "shasum": "56afc97a83a095d50ba365deb7c5f063219e77cd",
+        "tarball": "https://registry.npmjs.org/1te/-/1te-1.0.7.tgz",
+        "fileCount": 29,
+        "unpackedSize": 173712,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgBCZZCRA9TVsSAnZWagAA2gIP/0632emb+LgD8psl0k51\n+c/OXrN8JAmVB5M+H8fBgrE6uCEOgbOKqxb00fmsKH/HoIoLXl4rBMGgtrbV\nAGURn7snKtIGuldsdO8Z16hxpNC2uulHKd70w17nnlUXa2Lo/AlUYSE288/7\njz1b26445hO3c6iWvLhxnHZZUnpLYxh/aZwu2h/64vVfrlmTdwQQUj7qXHsC\nniktD7cCMp8cylyOGs69rfjqbKzMBWA6rbRwNda7lQd2LXAwOlxmUsSp1h+n\nEwD63SKeIuvhlmiqEzrK9j3HR9XouZj+zXrrKOpO/KJeLJ7/gHIyrIHinjn6\n/nq7eZcPMoBTodPtP74P0naz5PS8VhxTbl0GXXDygfFyHL//r1gduCRIsGlW\nOLLYSjtEJZvCObSHKxRxh84hWjJJuLa1UxaKm6XQUIY4FTnhW5ADI+ymH7wE\nhszvquFmL9d7V7/JMb4gxZhzOdvCVlkkOpGW2zTr+UXxEpN7eCUaqnbQ2Fgf\nydthV2LdESmJnxVZIWGHSW8B7A3pKRarhcrqDK3uXZWA+cPN9noAKPPoB+CL\nfJUvy221L2nQmhDN5MswRDpdksvnC5Y8g1CaOzVwF7PduNTKzXWu8F7xHoDW\nhs67arJkuvH/GbrlIqGfPfCEILtW6R8DDO+hRCX8XCr3rCIZQkXT+G2jshks\nqhbc\r\n=k5Cc\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEMCICsgNXW/ChuFrw9/uGzwW47TUEk0/DqSUuHvdq0h9EYSAh93+B4T+P5CEEjUoirvUGLzX8VNWfhjDWjRXGpsHNgr"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "vsamaru",
+        "email": "vsamaru@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "vsamaru",
+            "email": "vsamaru@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1te_1.0.7_1610884697144_0.6648622282801229"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,54 @@
+{
+    "name": "1a2b3c_simple-calculator",
+    "version": "1.0.3",
+    "description": " A simple calculator using Typescript, Node.js and Inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "1a2b3c_simple-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "1a2b3c_simple-calculator": "^1.0.2",
+        "inquirer": "^9.2.19"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "1a2b3c_simple-calculator@1.0.3",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-K6PlQ0/lArT3JTgKhj9Z7d4ymDpmxmFvE8DsLkwHk4fSIU+HRAvwYTUL/T5ZgslFLH3KbXsTlGBBLc4ar/nhnA==",
+        "shasum": "1515efa3097211a77f02504ad22534ce7f8ad0f7",
+        "tarball": "https://registry.npmjs.org/1a2b3c_simple-calculator/-/1a2b3c_simple-calculator-1.0.3.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14965,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCsV8J/Jtj6qhVc9KsP3nDEkPfo/DPYOTfSCrcAWg5ESQIhAKDwCfu1ja1W2nM+1dN4dyMeDm2roxUkdw634lvrnsj8"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "anmol_saleem",
+        "email": "anmolsaleem661@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "anmol_saleem",
+            "email": "anmolsaleem661@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1a2b3c_simple-calculator_1.0.3_1715910921414_0.9794157366012077"
+    },
+    "_hasShrinkwrap": false
+}

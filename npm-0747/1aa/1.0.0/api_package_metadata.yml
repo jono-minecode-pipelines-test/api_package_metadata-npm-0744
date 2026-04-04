@@ -1,0 +1,66 @@
+{
+    "name": "1aa",
+    "version": "1.0.0",
+    "description": "Find unused npm names",
+    "homepage": "https://github.com/fssccf/searchname-npm#readme",
+    "main": "index.js",
+    "bin": {
+        "unn": "cli.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "npm",
+        "names",
+        "unused",
+        "find"
+    ],
+    "author": {
+        "name": "FSC"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git://github.com/npm/npm.git"
+    },
+    "dependencies": {
+        "axios": "^0.20.0"
+    },
+    "bugs": {
+        "url": "https://github.com/npm/npm/issues"
+    },
+    "_id": "1aa@1.0.0",
+    "_nodeVersion": "14.13.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-HM4Wt6pZ4h0RqsSMYXWvJzGOsEwW/DrIWPWzGAXmal2FDJ/uDptbAQRO89RcLRiWPIe3wGNA0EaLTwysBiDvMw==",
+        "shasum": "b4c0bc6435a5080797d2ab4a24bb76ba62e41f97",
+        "tarball": "https://registry.npmjs.org/1aa/-/1aa-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 506,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfnnwUCRA9TVsSAnZWagAAAmkP/RteFF2sS8YDvAeGBtrG\nFSLzkqknJp7RKkqS3NCDc9XXhIp5n8OLPxn10/w6bxlt8ibP4RqTFC3iJRc9\nhYxsdSo1zZCWBo2vRa7mhR/r0b4KUINkt9Q3z8Mlc0fRFDvLm3iASXinwspP\n3DpDHBZrqhLUlacYor7ccd1CNXiHAGdZtTHby7dQFjb51lHiNkayAhFafXyu\nGSdlGgiXWON3uaWiOa6u3j4r1O5G1dn99xSNmeCbEpRbO4gs2VRKdI5itFwK\nhr4M8nHQ5s+mgSK0lls1fs5csotis8Tktq+dP1w+biXbH0gq24++AHp4nvF6\n61Jr6kNFVMUMZCXFSAZXIcx/XVylnkVgWSvjVw4zHRnyx4pzfPnyNyfRgFz5\n9kqWPIY6DdMY2UOUWfqXLtuXLJMRIgCbIFYv4soD8Sf96985ZZLm4fEWObZX\nobOmWLDIDFJo0SuUggunXWeA81wZVID42N5/4cPIa50EV4/1gaJmKDE8Peuj\nqYCwnqqcM0aBkrIRjmVHu+53fYVD9A2j+h+EJb7yI4OWTKADQMzFsmc4lGf+\nlp1PSA7jATzK8aK65QdkUXbrzwih4iLsYWd2Lo9K8skX8H4Yc2KDB2ZVW9iU\nvNcsx5HMnXIc2FcAY3n0k+ky+78c/iJbXvMBF2O1C1/6KADpOiYAVk4yySFR\n1Ina\r\n=SalF\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDhVT4eh9F37jC8LD4YaUY2NPTR1Lgz9Jua/nBHFv713QIhAPQrs2WkPCb1/ojPA7t47weUU05LPAlreAcxvGxK4h+F"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "fssccf",
+            "email": "xej@outlook.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "fssccf",
+        "email": "xej@outlook.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1aa_1.0.0_1604221971855_0.9069033050420374"
+    },
+    "_hasShrinkwrap": false
+}

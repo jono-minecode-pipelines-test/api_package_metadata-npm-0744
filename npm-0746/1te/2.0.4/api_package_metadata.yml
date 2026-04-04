@@ -1,0 +1,61 @@
+{
+    "dependencies": {
+        "dateformat": "^4.5.1",
+        "debug": "^4.0.1",
+        "firebase-firestore-lite": "^1.0.1",
+        "minimist": "^1.2.0",
+        "module-alias": "^2.2.2",
+        "node-fetch": "^2.2.0",
+        "sandwich-stream": "^2.0.1",
+        "telegram-typings": "^3.6.0"
+    },
+    "devDependencies": {
+        "@cfworker/web": "^1.6.3",
+        "@types/node": "^13.1.0",
+        "typescript": "^3.0.1"
+    },
+    "main": "telegraf.js",
+    "name": "1te",
+    "scripts": {
+        "lint": "eslint .",
+        "precommit": "npm run lint && npm run typecheck && npm test",
+        "test": "ava test/*",
+        "typecheck": "tsc"
+    },
+    "type": "commonjs",
+    "types": "./typings/index.d.ts",
+    "version": "2.0.4",
+    "_id": "1te@2.0.4",
+    "_nodeVersion": "14.3.0",
+    "_npmVersion": "7.5.3",
+    "dist": {
+        "integrity": "sha512-/yoUP2bJ9NA2v3gpCozszT0lDVa7NGisWHbAaPWjEI5xgvyoWcgRJqdinRZSKKQ+Q8vpSSJVh404GbQE/vNDTw==",
+        "shasum": "c7270fe7b21733dc119cdb4ec18d4e0115908b09",
+        "tarball": "https://registry.npmjs.org/1te/-/1te-2.0.4.tgz",
+        "fileCount": 37,
+        "unpackedSize": 180787,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgKhXXCRA9TVsSAnZWagAAt+0P/3r6lp+KMwXkhZx3Vx25\nD8iw9w6v8soFhdkmDB+YXX89jh4WPFvPOIfwGsEPpufKw7hSfB1vl04YG+6S\n6coyCEM+uBTrNBeBMQZi4hPFRLMvYStd/s+E931Y9NJuajaFF3DCYy8GY8jG\nhv9dGuDWcT7qkQ6jABsoJBSZS0SQBVw3+KH9wIuorTUc6sSeYZfb872GL+zs\nVPyLfaSWRM6IirPkyZL2rcQG1ulrPtHSVscjcqiO2QUEDqNZuodEi5D9g3vQ\nMzDWXPkZjjHDbO3IbE/iWZMTGcI1MBYGEgTkWoPv0kRh9mSsJ2Xh3IyGDVjW\nC8rDhU/tiebZf2gTQ1qY+SySmv62BABDN5kw6mpFIt0hBe3+7ULAebFalnEj\n/2kGEiv5e/H8WE5VnD1508urItI6lE1+OoSqoPk8mNqa5bfsTctqa1DptYP4\nZD8aBU4qwGjbj/TIBT1+P38eKsmda83fKRyLmcoNJDrtS4gJlBNjzKfURnwz\nuDSoUexSgxJUwo+4HYG3TxTj+nSenYd12v6vJtMthuUO7El+Qy7ZP71676CZ\nxJ0xA1Vc5OfKIwMgYlyKhp7dbxQXFDis3LN8Z7ZDhmwSXwl56nR4V4Bw0rjR\nYWiNdfkyewUWE0iGdi88M3iDh6BE5jv0l5UnmSZRScz2CRZv7AM1bRmnZZa2\nOS4i\r\n=9pNz\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHs2CZAoACvIDqefjAN8jquzwD8H5XnUsnf0c3JG7/llAiEAiWOeCZ8bKSJVIICDlwgA6cIzmHGGw+65MFH8FDrr00E="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "vsamaru",
+        "email": "vsamaru@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "vsamaru",
+            "email": "vsamaru@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1te_2.0.4_1613370838778_0.8417513684443718"
+    },
+    "_hasShrinkwrap": false
+}

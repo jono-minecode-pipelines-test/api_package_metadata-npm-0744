@@ -1,0 +1,45 @@
+{
+    "name": "1hz8cg",
+    "version": "3.0.8",
+    "description": "1hz8cg",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "williamgarcia508h"
+    },
+    "license": "ISC",
+    "_id": "1hz8cg@3.0.8",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-I2QfDMQs88+fPaZwG/DZ6g2xXaiaT9WzojUOgd7nKDwR3NTpazgD0GOW7Z0Rv0tECImjkmNTITohZplx8FlDOg==",
+        "shasum": "948d8a9ec0f4fafa59b1cde5784bb8e729e91859",
+        "tarball": "https://registry.npmjs.org/1hz8cg/-/1hz8cg-3.0.8.tgz",
+        "fileCount": 2,
+        "unpackedSize": 896,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDxR0cpFJOPk31bJbdrnFZzW+hkvbps+Rj8qeM94IAJPQIgLJVwjNclJKWiT157viE1sacZmusE51xMqzXyLe53eGU="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "williamgarcia508h",
+        "email": "williamgarcia508h@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "williamgarcia508h",
+            "email": "williamgarcia508h@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1hz8cg_3.0.8_1683491941690_0.19438175728197393"
+    },
+    "_hasShrinkwrap": false
+}

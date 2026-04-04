@@ -1,0 +1,48 @@
+{
+    "name": "1997-avatars",
+    "version": "1.0.2",
+    "description": "none",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "CAPTAIN"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "discord.js": "^14.14.1"
+    },
+    "_id": "1997-avatars@1.0.2",
+    "_nodeVersion": "20.8.1",
+    "_npmVersion": "10.1.0",
+    "dist": {
+        "integrity": "sha512-mKBQcmERbGMYehHy8tSeXdjweHyal5Sl2qZoJ+RvXWDZHzTzWqqsEoYbCp85iNwb+VoyKJve7CzV2CxdDESc/w==",
+        "shasum": "40805956a303d3ed05db9f8129b24acc78b7d517",
+        "tarball": "https://registry.npmjs.org/1997-avatars/-/1997-avatars-1.0.2.tgz",
+        "fileCount": 2,
+        "unpackedSize": 1087,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICWYqY80XEEJetLbYBcWFvoDnxHGx2NJezYDzzgp1x52AiBvmoy/6+JL7ld9FpSwjzZp8jj9aSFrm98n7vAhAT37Og=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "captain69xx",
+        "email": "trifonasboci@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "captain69xx",
+            "email": "trifonasboci@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1997-avatars_1.0.2_1710770611681_0.6464580833018982"
+    },
+    "_hasShrinkwrap": false
+}
