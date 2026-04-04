@@ -1,0 +1,46 @@
+{
+    "name": "1xbet-klubnaia-karta-fbhn5dqrf",
+    "version": "1.0.0",
+    "description": "1xbet-klubnaia-karta-fbhn5dqrf",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1xbet-klubnaia-karta-fbhn5dqrf@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-uORHNzRY2AonXEktD3bTed0pWWD0twG47rcddFZKooynVWPJqsHH9h5MvJTCw2IKcF90+HONPojYCPzh9CX7vg==",
+        "shasum": "328f47cc6428c1d5ac7bda660246798b970f30c5",
+        "tarball": "https://registry.npmjs.org/1xbet-klubnaia-karta-fbhn5dqrf/-/1xbet-klubnaia-karta-fbhn5dqrf-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 6883,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEYFQhUc3w7+1acb7CW02nChy3DHzMcktcq3dcKROr3GAiAloXOfWB+uO1ZRBeshdrolmX07QBrrLGp75c9lkLQHoA=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxKkACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmoQBBAAmO6y8JDGd6Kp8/do5VTWGddPyPSbRPbmbVtygdzP5IkrZLD0\r\nBjQv1kyXKcMNreVp680lEKfpbyXqY5XRFUiMouch7AMOg1nEuQFxXWuihIWq\r\nFGJNH0v9d/Vh7P1SV4BzhJFHpasWathARBpLUIwD4OBxXdmmQf/Q2aobhI5f\r\n3M66pUJKqu/KVCuRP3ezFeTNIjHeF5XqVP3ef16j4Wh0eOSXeEqXzTSZlk4x\r\npkJh6wlfrKP9bfP9aUhHfpx2NwcxTHdBLwNakemQVfIBXVeyhj+fhVrz2RfK\r\nFqJ/fT1gt/2/9/d0Jg/+cy1MlPXqttLrimYcS4Qfpo3O2km/9HsoGMIOYeRw\r\n5tvZ1U2u51Q9U9gUwOtSMlhsHJgUxR+qb2/vaaFdsu93bJoxbaErAsO7oSOe\r\nnBvXmyGnK/45P8Og4lfuAIn18YtWo3StNRWC6VgjjOVLm8KsILIE5j+ayJuo\r\nPERN+ilkCeEyLCXFjB6rkdzgvjhhRX77fD7uhH+flCuj2DJ7Okfba8ipS1tX\r\nFhxF2OwPxBZVbLp4ij5LP/WylsRLrPhpAvnsqb+9HLMfzS+G06YpGJiPuBvk\r\nHOlr5ZDBbw5bJO2SKaduOmAYunY/rt7qfu2Cr4jVdBtxv5UII6WOu1M+AluQ\r\njBYAVrPXGUahUAwM3MgozX9+Lt/1ndcuHKQ=\r\n=1Vqd\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "hfydhysusciv",
+        "email": "hfydhysusciv@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hfydhysusciv",
+            "email": "hfydhysusciv@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1xbet-klubnaia-karta-fbhn5dqrf_1.0.0_1682117284699_0.802908408868868"
+    },
+    "_hasShrinkwrap": false
+}

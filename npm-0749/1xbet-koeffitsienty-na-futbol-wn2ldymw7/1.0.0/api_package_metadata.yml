@@ -1,0 +1,46 @@
+{
+    "name": "1xbet-koeffitsienty-na-futbol-wn2ldymw7",
+    "version": "1.0.0",
+    "description": "1xbet-koeffitsienty-na-futbol-wn2ldymw7",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1xbet-koeffitsienty-na-futbol-wn2ldymw7@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-VrYYuzqz6qyFyNL3uC7JRxk2vrVj10rAcGmo6yLJW+FRT9woGWqvBHVSSyO8mJ+22mfgWH+iMNlpqxXj4thJqQ==",
+        "shasum": "343e35855089bf82308cd03712e98be214d1a3b9",
+        "tarball": "https://registry.npmjs.org/1xbet-koeffitsienty-na-futbol-wn2ldymw7/-/1xbet-koeffitsienty-na-futbol-wn2ldymw7-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 6584,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDt6Jnvv7qIKA3M7XFZaH48a5rs5iDWOTEkoTRuv4isUQIgIMKkPoak7yPEYYaxcSu6YjtLXG+izIGLCjFXUAVZwJs="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxB5ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmpm/g//SjwF+uK5H+D3KstA8ch3V7TGw9pfIU8jYpPqTywlvqkYNvPU\r\nH1grVqDH3IKfn+bC03W4AKMVV5WM/EDoUwlAMBAVewG3/Tex1eN/LM2sc5i3\r\n6qJX1eI7oJ64z0QYW6u95jAC4fXXQ9EQxT5JskA6y2e8CtL7z3Iryf8dZFWP\r\ny4Tzg/v2vbSkfhjrVW4stxiXu0jN+uJGu+E6kOeBibjloQ4ZlOQtBb+af3g0\r\nHZg8owlGPckev9wfULTKm97a7ne1uNckwU3qI1WZYy4wt5MgN7wXIk3bY880\r\n3V3g50QFHbTfkjQkbcqm0bWubj0GqIB1NpcME0ZXaCUf/03btTYLvKBlSkJm\r\nd2v3Wg9IgOryVHTsFjU13Hgp7/GUbOZK1QPPwaJs34P8exaBKbbAPwrdSGLj\r\nDvGOZXtfTKmIX7z+EZvyLAe+hAwPUY0KNW2pKCufxhPoCm/yWkGpIHi0OK/+\r\ndwH0g0iRf1OsFt3Th0g1/FnmfbfVITEVO7gVpM2abl6TcDtXZSmBZ1wJ4Ktp\r\n0Tmio22eFFceFGJoyo8UZWp+u4+JqNluu/z6YMBpYmpzfZ+8ULbEi8BIGA1i\r\nQSZi+DkaINxHINFPFYnGf0mG9XYFBug79tb6cIujjPc/nzxf4uue8EJ3u8pB\r\nYRBqoJHoVEGlDuvI5GfcC0WxZ+ppADtY7Wg=\r\n=aGX4\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "mkgqhmxlsmck",
+        "email": "mkgqhmxlsmck@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "mkgqhmxlsmck",
+            "email": "mkgqhmxlsmck@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1xbet-koeffitsienty-na-futbol-wn2ldymw7_1.0.0_1682116729846_0.8911287349070296"
+    },
+    "_hasShrinkwrap": false
+}
