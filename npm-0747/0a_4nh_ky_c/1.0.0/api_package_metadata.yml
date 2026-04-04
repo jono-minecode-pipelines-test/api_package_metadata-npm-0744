@@ -1,0 +1,50 @@
+{
+    "name": "0a_4nh_ky_c",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "mcp_02"
+    ],
+    "author": {
+        "name": "mcp_02"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "mcp_02": "^1.0.1"
+    },
+    "_id": "0a_4nh_ky_c@1.0.0",
+    "_nodeVersion": "21.7.1",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-fkgLRTrztP3FDnq51oXvCE2/ZUsTGVusYg44vHkz3985IXNhZ5Vphhg4jyCWIgO4bowtOS//j8rYSE3MZOgEGA==",
+        "shasum": "179e93bd6da2bb9a7f9f6baf837b9ee288aacd67",
+        "tarball": "https://registry.npmjs.org/0a_4nh_ky_c/-/0a_4nh_ky_c-1.0.0.tgz",
+        "fileCount": 32,
+        "unpackedSize": 6593053,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCatgruMFoOKh0ppKtbnB3swsWewAYX4YpnvEgqGbUQtAIgJGh+09SZdJ4Kp5wtNuUDDad6I27+jrU13dHv6NWzik0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "doanhhy",
+        "email": "cuongqtm1993@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "doanhhy",
+            "email": "cuongqtm1993@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0a_4nh_ky_c_1.0.0_1718210307546_0.2747895939366871"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,45 @@
+{
+    "name": "0kaeyu",
+    "version": "3.2.0",
+    "description": "0kaeyu",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "stevenphillips729s"
+    },
+    "license": "ISC",
+    "_id": "0kaeyu@3.2.0",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-cF8rnY3c0hxgJVhncTRsgaRPoj/3/CtzGA9me1W7CWYUBhzXve7svILG1tsACq9zcWtUfiN3OZ7YW93n6eF9nA==",
+        "shasum": "cb6fd2b050d09f95ef85cd87c33886ea3f9f894a",
+        "tarball": "https://registry.npmjs.org/0kaeyu/-/0kaeyu-3.2.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 971,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGJ3AGDidQN7ZJxpGcYHPhd6/1LXsiIlakA8q/d9aPwhAiEA3cf+O0/qkR2+GAdpoP4IvKAjgvk8W7y6Vf0lsOYYsOY="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "stevenphillips729s",
+        "email": "stevenphillips729s@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "stevenphillips729s",
+            "email": "stevenphillips729s@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0kaeyu_3.2.0_1683410337552_0.4562289332454883"
+    },
+    "_hasShrinkwrap": false
+}

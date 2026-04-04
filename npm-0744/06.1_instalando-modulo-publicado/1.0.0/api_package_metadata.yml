@@ -1,0 +1,46 @@
+{
+    "name": "06.1_instalando-modulo-publicado",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@andersonchaves40/fullstackclub": "^1.0.1"
+    },
+    "_id": "06.1_instalando-modulo-publicado@1.0.0",
+    "_nodeVersion": "20.18.0",
+    "_npmVersion": "10.8.2",
+    "dist": {
+        "integrity": "sha512-V40uacFk69w6npYiwJbbctU5LVVOFZJkB+6rnSHpgudGzaBX+1jmf6Iqwl/JrJMbaX6QdWQaPFRHq5ixTwFqFQ==",
+        "shasum": "a16fc7789534fca6a98cceb9f2ae1e5e4b743621",
+        "tarball": "https://registry.npmjs.org/06.1_instalando-modulo-publicado/-/06.1_instalando-modulo-publicado-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 376,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDbOwBFRK2v2kXmTHhMx67MgNIh/SFWKj3YQFF3FBCHewIgUsrcc+NeEQXTI85EC/LgP0WJdHzw7kG67pdii2LQ8xU="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "andersonchaves40",
+        "email": "andersonchaves30@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "andersonchaves40",
+            "email": "andersonchaves30@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/06.1_instalando-modulo-publicado_1.0.0_1728913592925_0.6316921276632843"
+    },
+    "_hasShrinkwrap": false
+}

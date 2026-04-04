@@ -1,0 +1,45 @@
+{
+    "name": "03npmxiaoxiea",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "03npmxiaoxiea@1.0.0",
+    "_nodeVersion": "12.9.1",
+    "_npmVersion": "6.10.2",
+    "dist": {
+        "integrity": "sha512-QS4MzyH7yNShCT7YsXtoiN+NjM0aV1EojGSgakX9HmC88P/JkXBf1xkmFuQ281EcpJLC1W0Fr3K2qRghonB8ag==",
+        "shasum": "e57cf093121ebb7d2898644fe3b01198fc86aeef",
+        "tarball": "https://registry.npmjs.org/03npmxiaoxiea/-/03npmxiaoxiea-1.0.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 227,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgo6hZCRA9TVsSAnZWagAAUI4P/R1l07aqRbd5++q6/sB0\n78AjwuPXQbht8mRBqowKHuehj3D8jOv7KXgxU/BBxrEJyYhEyQCiagitsMiM\n2v23kUhfvJSooZlSsgLYbM29FD3TWbLMpQkpz/U/FqSp1W08sNCFcceWcU3V\nU/DdugUznld5iOD8W8WoJEsw/FX8F6hFJ3tEtVSTB8baiMIXhjA/9FgHcBsb\nOkkH8kkg79U40Tx7DyMwbiN0iN3Xz4uJ5S02OpVEbXxtAGNF7arDnNOrwBOc\nok4b6tlCImgF1M9NuHiG+Hs8w30gx19Zv9mT3Y6Z89q0aU+HGJBMdii77UIf\n2t70QjX7VG7rvl9dgUi3Q1rTZrQyf+aV/VYEBmslBc8GgGWiHY5tMZpeB6U8\nMSaQRHc9diHQ5rnIXdIjWwQJgZvN4OZCv5Q0NHDk8NcinUljdkV6oQ5XNRhJ\n0T4GMyGQIr33xCHICbYNOyLDlArcP318s0tSPN9klonHpKhSDZaMkaIlYR2n\nl3skM4zGTBdDBezgOTl95g6AlFffBfjiqlzFYChJXkcXi9B0mTjAevNywwqJ\n12gI0bOarvIBhaNhLgciwgnRWlRSlIastxCZSNVzY9MVN33tffVV3OTe6UDd\nxVMfzwJnptguJJRb658ESl3w9G/R1mmCMNdNozB1ItXgD2qh5D7vsa2vvPyl\nP6kS\r\n=mjp1\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGbtiGteVVvUtTxrKW5dQ34pOJhVRffsiclRVPaAvBPWAiAO0DD+VTlukFUOnKJQiis4gPPsO23M7Yru2i4B1MGFSQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "hl13",
+        "email": "1984708354@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hl13",
+            "email": "1984708354@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03npmxiaoxiea_1.0.0_1621338201240_0.9633180624275102"
+    },
+    "_hasShrinkwrap": false
+}

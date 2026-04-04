@@ -1,0 +1,56 @@
+{
+    "name": "091-currency-converter",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "091-currency-converter": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Muniza Zubair"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "091-currency-converter@1.0.0",
+    "gitHead": "6c0511efba208b3e90bdae487cc25172cc7209d5",
+    "_nodeVersion": "21.6.2",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-+sYPL20Ofs3pT6gEw92QJx7zz7inbAvzbGPaeV2gPm5HjNlW5NHMEUiLt524JK7NAXlPNJDqJ49IA6Is0EuElw==",
+        "shasum": "4da41c7f8db69f80c98c62fdce8fabfa6a95b09a",
+        "tarball": "https://registry.npmjs.org/091-currency-converter/-/091-currency-converter-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 14705,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAZwrWNIf7dl7clk9NuOUgjHAdXRBajX1KAVM24dTI0qAiA60r4fZcfqF6lDy2zF6q+oTgz/IoH/3cluIfnPh6oQkg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "munizazubair",
+        "email": "munizazubairkhan@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "munizazubair",
+            "email": "munizazubairkhan@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/091-currency-converter_1.0.0_1712346528781_0.7097191272743297"
+    },
+    "_hasShrinkwrap": false
+}

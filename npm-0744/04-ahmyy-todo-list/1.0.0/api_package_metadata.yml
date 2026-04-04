@@ -1,0 +1,54 @@
+{
+    "name": "04-ahmyy-todo-list",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "04-ahmyy-todo-list": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.20"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.12.7"
+    },
+    "_id": "04-ahmyy-todo-list@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.5.2",
+    "dist": {
+        "integrity": "sha512-Pg1YoaExDtt3GoqlW8WZcu7ADYVpN8v1sbd9YXmZCE+hMXCCJekb/WagraHpiG+ssY9ZXeZsAXKmAWBHHrE0RQ==",
+        "shasum": "9fd37c95acc569c429d175d035f92e32736d6582",
+        "tarball": "https://registry.npmjs.org/04-ahmyy-todo-list/-/04-ahmyy-todo-list-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14304,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIALBxSrDTw3EaE0q/SIgLE7A4fuEYEFovWpMQCKyMFAtAiEAlw3gMrnFHchUVB3hcZ/pCWCCc+zbpsL5qD7kTGxSDYI="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "yayy_ahmi",
+        "email": "contact.ahmed7887@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "yayy_ahmi",
+            "email": "contact.ahmed7887@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04-ahmyy-todo-list_1.0.0_1714140909980_0.4958526554408673"
+    },
+    "_hasShrinkwrap": false
+}
